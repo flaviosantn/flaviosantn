@@ -1,5 +1,11 @@
 <div align="center">
 
+<img src="assets/banner.svg" width="100%" alt="Animated banner: cat watching the rain over the rooftops" />
+
+</div>
+
+<div align="center">
+
 # Flávio Santana
 
 ### Computer Science Student
