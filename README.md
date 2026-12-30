@@ -57,8 +57,8 @@ Always learning and looking for new challenges — exploring programming, buildi
 
 <div align="center">
 
-<img height="155" src="https://github-readme-stats.vercel.app/api?username=flaviosantn&show_icons=true&hide_border=true&bg_color=0D0B12&title_color=F5F3F7&icon_color=9D7BD8&text_color=A5A0AD&ring_color=4B2670" alt="GitHub Stats" />
-<img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=flaviosantn&layout=compact&hide_border=true&bg_color=0D0B12&title_color=F5F3F7&text_color=A5A0AD" alt="Most Used Languages" />
+<img height="155" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=flaviosantn&theme=github_dark" alt="GitHub Stats" />
+<img height="155" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=flaviosantn&theme=github_dark" alt="Most Used Languages" />
 
 <br>
 
