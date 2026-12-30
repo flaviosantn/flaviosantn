@@ -122,8 +122,8 @@ Calculadora simples desenvolvida em Python.
 <a href="https://instagram.com/_flaviosntn">
   <img src="https://img.shields.io/badge/Instagram-30104A?style=flat-square&logo=instagram&logoColor=F5F3F7" alt="Instagram" />
 </a>
-<a href="https://discord.gg/boingzz">
-  <img src="https://img.shields.io/badge/Discord-30104A?style=flat-square&logo=discord&logoColor=F5F3F7" alt="Discord" />
+<a href="https://discord.com/users/1577396538924208195">
+  <img src="https://img.shields.io/badge/flavioempinapipa-30104A?style=flat-square&logo=discord&logoColor=F5F3F7" alt="Discord: flavioempinapipa" />
 </a>
 <a href="https://github.com/flaviosantn">
   <img src="https://img.shields.io/badge/GitHub-30104A?style=flat-square&logo=github&logoColor=F5F3F7" alt="GitHub" />
