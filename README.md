@@ -1,59 +1,132 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0D0221,50:2A0A4A,100:4B0082&text=Hi,%20I%27m%20Fl%C3%A1vio%20%F0%9F%91%8B&fontSize=42&fontColor=39FF14&fontAlignY=38&desc=Computer%20Science%20Student&descSize=18&descColor=BC8CFF&descAlignY=58" alt="Header" />
+# Flávio Santana
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=39FF14&center=true&vCenter=true&width=520&lines=Aspiring+Developer;Open+to+New+Opportunities;Always+learning.+Always+evolving." alt="Typing SVG" />
-</a>
+### Computer Science Student
+
+<sub>ASPIRING DEVELOPER · OPEN TO NEW OPPORTUNITIES</sub>
+
+</div>
 
 <br>
 
-Interested in **software development**, **technology** and **cybersecurity**.
-Always learning and looking for new challenges.
+<table>
+<tr>
+<td width="62%" valign="top">
+
+## About me
+
+I'm a Computer Science student interested in **software development**, **technology** and **cybersecurity**.
+
+Always learning and looking for new challenges — exploring programming, building projects and evolving a little every day.
+
+*Always learning. Always evolving.*
+
+</td>
+<td width="38%" align="center" valign="top">
+
+<img src="assets/cat-1.svg" width="230" alt="Cat wearing sunglasses, black and white" />
+
+</td>
+</tr>
+</table>
+
+---
+
+## Technologies
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Python-30104A?style=flat-square&logo=python&logoColor=F5F3F7" alt="Python" />
+<img src="https://img.shields.io/badge/C-30104A?style=flat-square&logo=c&logoColor=F5F3F7" alt="C" />
+<img src="https://img.shields.io/badge/C++-30104A?style=flat-square&logo=cplusplus&logoColor=F5F3F7" alt="C++" />
+<img src="https://img.shields.io/badge/HTML5-30104A?style=flat-square&logo=html5&logoColor=F5F3F7" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-30104A?style=flat-square&logo=css3&logoColor=F5F3F7" alt="CSS3" />
+<img src="https://img.shields.io/badge/Java-30104A?style=flat-square&logo=openjdk&logoColor=F5F3F7" alt="Java" />
+<img src="https://img.shields.io/badge/MySQL-30104A?style=flat-square&logo=mysql&logoColor=F5F3F7" alt="MySQL" />
+<img src="https://img.shields.io/badge/Arduino-30104A?style=flat-square&logo=arduino&logoColor=F5F3F7" alt="Arduino" />
+<img src="https://img.shields.io/badge/Git-30104A?style=flat-square&logo=git&logoColor=F5F3F7" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-30104A?style=flat-square&logo=github&logoColor=F5F3F7" alt="GitHub" />
+<img src="https://img.shields.io/badge/VS%20Code-30104A?style=flat-square&logo=visualstudiocode&logoColor=F5F3F7" alt="VS Code" />
 
 </div>
 
 ---
 
-## 💻 Languages & Tools
+## GitHub Statistics
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,c,cpp,html,css,java,mysql,arduino,git,github,vscode&theme=dark" alt="Languages and Tools" />
+<img height="155" src="https://github-readme-stats.vercel.app/api?username=flaviosantn&show_icons=true&hide_border=true&bg_color=0D0B12&title_color=F5F3F7&icon_color=9D7BD8&text_color=A5A0AD&ring_color=4B2670" alt="GitHub Stats" />
+<img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=flaviosantn&layout=compact&hide_border=true&bg_color=0D0B12&title_color=F5F3F7&text_color=A5A0AD" alt="Most Used Languages" />
+
+<br>
+
+<img src="https://streak-stats.demolab.com/?user=flaviosantn&hide_border=true&background=0D0B12&ring=4B2670&fire=9D7BD8&currStreakLabel=F5F3F7&sideLabels=A5A0AD&currStreakNum=F5F3F7&sideNums=F5F3F7&dates=A5A0AD" alt="GitHub Streak" />
+
+<br>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=flaviosantn&bg_color=0D0B12&color=A5A0AD&line=4B2670&point=9D7BD8&area=true&area_color=30104A&hide_border=true&custom_title=Contribution%20Graph" alt="Contribution Graph" />
 
 </div>
 
 ---
 
-## 📊 GitHub Statistics
+## Projects
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=flaviosantn&show_icons=true&hide_border=true&bg_color=0D0221&title_color=39FF14&icon_color=BC8CFF&text_color=E6E6FA&ring_color=39FF14" alt="GitHub Stats" />
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=flaviosantn&layout=compact&hide_border=true&bg_color=0D0221&title_color=39FF14&text_color=E6E6FA" alt="Most Used Languages" />
+### [linkshield](https://github.com/flaviosantn/linkshield)
 
-</div>
+Validador de links suspeitos desenvolvido em Python.
+
+<sub>Python</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### [calculadora-python](https://github.com/flaviosantn/calculadora-python)
+
+Calculadora simples desenvolvida em Python.
+
+<sub>Python</sub>
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🌐 Connect with Me
+<table>
+<tr>
+<td width="38%" align="center" valign="top">
 
-<div align="center">
+<img src="assets/cat-2.svg" width="240" alt="Snow leopard cub reaching out, black and white" />
+
+</td>
+<td width="62%" valign="top">
+
+## Connect with me
 
 <a href="https://www.linkedin.com/in/fl%C3%A1vio-santana-siqueira-006162410/">
-  <img src="https://img.shields.io/badge/LinkedIn-2A0A4A?style=for-the-badge&logo=linkedin&logoColor=39FF14" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-30104A?style=flat-square&logo=linkedin&logoColor=F5F3F7" alt="LinkedIn" />
 </a>
 <a href="https://instagram.com/_flaviosntn">
-  <img src="https://img.shields.io/badge/Instagram-2A0A4A?style=for-the-badge&logo=instagram&logoColor=39FF14" alt="Instagram" />
+  <img src="https://img.shields.io/badge/Instagram-30104A?style=flat-square&logo=instagram&logoColor=F5F3F7" alt="Instagram" />
 </a>
 <a href="https://discord.gg/boingzz">
-  <img src="https://img.shields.io/badge/Discord-2A0A4A?style=for-the-badge&logo=discord&logoColor=39FF14" alt="Discord" />
+  <img src="https://img.shields.io/badge/Discord-30104A?style=flat-square&logo=discord&logoColor=F5F3F7" alt="Discord" />
+</a>
+<a href="https://github.com/flaviosantn">
+  <img src="https://img.shields.io/badge/GitHub-30104A?style=flat-square&logo=github&logoColor=F5F3F7" alt="GitHub" />
 </a>
 
 <br><br>
 
-*Always learning. Always evolving.* 💜💚
+<sub>Always learning. Always evolving.</sub>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:4B0082,50:2A0A4A,100:0D0221&section=footer" alt="Footer" />
-
-</div>
+</td>
+</tr>
+</table>
